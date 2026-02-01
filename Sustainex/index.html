@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sustainex Infra & Interiors</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Sustainex Infra & Interiors</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Designing Spaces. Building Trust.</h1>
+    <p>
+      We specialize in residential interior design and turnkey execution, creating homes that are functional,
+      elegant, and tailored to your lifestyle. From concept to completion, we deliver thoughtfully designed interiors
+      with quality craftsmanship and timely execution.
+    </p>
+    <p class="tags">Residential • Turnkey Interiors • Custom Solutions</p>
+    <a class="btn" href="#contact">Book a Consultation</a>
+    <a class="btn-outline" href="tel:+91XXXXXXXXXX">Call Now</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>Who We Are</h2>
+  <p>
+    Sustainex Infra & Interiors is a design-led interior firm focused on creating practical, aesthetic,
+    and long-lasting living spaces. We believe good design is a balance of creativity, functionality,
+    and execution excellence.
+  </p>
+  <p>
+    Starting with residential interiors, we are steadily expanding our capabilities into commercial interiors
+    and infrastructure solutions.
+  </p>
+</section>
+
+<section id="services" class="section gray">
+  <h2>Residential Interiors (Primary Focus)</h2>
+  <ul>
+    <li>Living Room Interiors</li>
+    <li>Bedroom Design & Wardrobes</li>
+    <li>Modular Kitchens</li>
+    <li>False Ceiling & Lighting</li>
+    <li>Painting, Textures & Wallpapers</li>
+    <li>Custom Furniture & Carpentry</li>
+    <li>Turnkey Home Interior Execution</li>
+  </ul>
+</section>
+
+<section id="portfolio" class="section">
+  <h2>Our Work</h2>
+  <div class="portfolio-buttons">
+    <button onclick="openGallery('bedroom')">Bedrooms</button>
+    <button onclick="openGallery('kitchen')">Modular Kitchens</button>
+    <button onclick="openGallery('living')">Living Spaces</button>
+  </div>
+</section>
+
+<div id="galleryModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeGallery()">×</span>
+    <div id="galleryImages" class="gallery-grid"></div>
+  </div>
+</div>
+
+<section id="process" class="section gray">
+  <h2>How We Work</h2>
+  <ol>
+    <li>Consultation & Requirement Understanding</li>
+    <li>Design & Planning</li>
+    <li>Execution & Coordination</li>
+    <li>Finishing & Handover</li>
+  </ol>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s Design Your Space</h2>
+  <p>📍 Attapur,Hyderabad</p>
+  <p>📞 ++917995163929,+918187036931,+916303092525</p>
+  <p>📧 sustaininterrior@gmail.com</p>
+  <p>🕒 Monday – Saturday | 10:00 AM – 7:00 PM</p>
+  <a class="btn" href="tel:+917995163929">Call / WhatsApp Us</a>
+</section>
+
+<footer>© 2026 Sustainex Infra & Interiors</footer>
+
+<script>
+const galleries = {
+  bedroom: [
+    "images/bedroom/bed1.jpg",
+    "images/bedroom/bed2.jpg"
+  ],
+  kitchen: [
+    "images/kitchen/kitchen1.jpg",
+    "images/kitchen/kitchen2.jpg",
+    "images/kitchen/kitchen3.jpg"
+  ],
+  living: [
+    "images/living/living1.jpg",
+    "images/living/living2.jpg"
+  ],
+};
+
+function openGallery(type){
+  const g = document.getElementById("galleryImages");
+  g.innerHTML = "";
+  galleries[type].forEach(src => {
+    const img = document.createElement("img");
+    img.src = src;
+    g.appendChild(img);
+  });
+  document.getElementById("galleryModal").style.display = "block";
+}
+function closeGallery(){
+  document.getElementById("galleryModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
